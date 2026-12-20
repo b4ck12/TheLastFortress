@@ -2690,6 +2690,12 @@
             "negatives": [
               "Content depends on the websites it scrapes"
             ],
+            "altlinks": [
+              {
+                "name": "aniv.tv",
+                "url": "https://aniv.tv/"
+              }
+            ],
             "ex-info": "note: there is annoying top banner (you can hide it)"
           }
         },
@@ -7212,6 +7218,28 @@
           }
         },
         {
+          "id": "hentaireadorg",
+          "title": "HentaiRead.org",
+          "link": "https://www.hentairead.org/",
+          "icon": "https://static.everythingmoe.com/icons/hentaireadorg.png",
+          "tags": [
+            "nsfw"
+          ],
+          "rank": 47,
+          "is_licensed": false,
+          "is_nsfw": true,
+          "has_details": true,
+          "status": "active",
+          "section": "hentairead",
+          "details": {
+            "negatives": [
+              "Small library",
+              "New site"
+            ],
+            "info": "note: Not related with <a href=\"/s/hentairead\">hentairead</a>"
+          }
+        },
+        {
           "id": "mangamaniacs",
           "title": "Mangamaniacs",
           "link": "https://mangamaniacs.org/",
@@ -7219,7 +7247,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 47,
+          "rank": 48,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7242,7 +7270,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7265,7 +7293,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7289,7 +7317,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7309,7 +7337,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 51,
+          "rank": 52,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7327,7 +7355,7 @@
           "tags": [
             "nsfw"
           ],
-          "rank": 52,
+          "rank": 53,
           "is_licensed": false,
           "is_nsfw": true,
           "has_details": true,
@@ -7349,7 +7377,7 @@
             "nsfw",
             "licensed"
           ],
-          "rank": 53,
+          "rank": 54,
           "is_licensed": true,
           "is_nsfw": true,
           "has_details": true,
@@ -7368,7 +7396,7 @@
             "nsfw",
             "licensed"
           ],
-          "rank": 54,
+          "rank": 55,
           "is_licensed": true,
           "is_nsfw": true,
           "has_details": true,
@@ -24508,7 +24536,32 @@
           "status": "active",
           "section": "database",
           "details": {
-            "info": "note: no review yet"
+            "info": "note: no longer maintained since 2019"
+          }
+        },
+        {
+          "id": "taizen",
+          "title": "Taizen",
+          "link": "https://taizen.moe/",
+          "icon": "https://static.everythingmoe.com/icons/taizen.png",
+          "tags": [
+            "Anime"
+          ],
+          "rank": 48,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "database",
+          "details": {
+            "positives": [
+              "Anime Tracker + Database",
+              "Nice API"
+            ],
+            "negatives": [
+              "Only aggregate data",
+              "New site"
+            ]
           }
         },
         {
@@ -24520,7 +24573,7 @@
             "Anime",
             "Manga"
           ],
-          "rank": 48,
+          "rank": 49,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24539,7 +24592,7 @@
             "Char",
             "char"
           ],
-          "rank": 49,
+          "rank": 50,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -24555,7 +24608,7 @@
           "link": "https://absoluteterritory.moe/",
           "icon": "https://static.everythingmoe.com/icons/absoluteterritory.png",
           "tags": [],
-          "rank": 50,
+          "rank": 51,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28463,12 +28516,28 @@
           }
         },
         {
+          "id": "akasha",
+          "title": "Akasha System",
+          "link": "https://akasha.cv/",
+          "icon": "https://static.everythingmoe.com/icons/akasha.png",
+          "tags": [],
+          "rank": 17,
+          "is_licensed": false,
+          "is_nsfw": false,
+          "has_details": true,
+          "status": "active",
+          "section": "gacha",
+          "details": {
+            "info": "Genshin impact character build rank/leaderboad"
+          }
+        },
+        {
           "id": "mygachalist",
           "title": "MyGachaList",
           "link": "https://mygachalist.com/",
           "icon": "https://static.everythingmoe.com/icons/mygachalist.png",
           "tags": [],
-          "rank": 17,
+          "rank": 18,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28484,7 +28553,7 @@
           "link": "https://twintaillauncher.app/",
           "icon": "https://static.everythingmoe.com/icons/twintaillauncher.png",
           "tags": [],
-          "rank": 18,
+          "rank": 19,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28506,7 +28575,7 @@
           "link": "https://collapselauncher.com/",
           "icon": "https://static.everythingmoe.com/icons/collapselauncher.png",
           "tags": [],
-          "rank": 19,
+          "rank": 20,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -28528,7 +28597,7 @@
           "link": "https://launcher.moe/",
           "icon": "https://static.everythingmoe.com/icons/default.png",
           "tags": [],
-          "rank": 20,
+          "rank": 21,
           "is_licensed": false,
           "is_nsfw": false,
           "has_details": true,
@@ -43970,6 +44039,12 @@
         "negatives": [
           "Content depends on the websites it scrapes"
         ],
+        "altlinks": [
+          {
+            "name": "aniv.tv",
+            "url": "https://aniv.tv/"
+          }
+        ],
         "ex-info": "note: there is annoying top banner (you can hide it)"
       }
     },
@@ -48462,6 +48537,28 @@
           "Old interface",
           "Basic reader"
         ]
+      }
+    },
+    "hentaireadorg": {
+      "id": "hentaireadorg",
+      "title": "HentaiRead.org",
+      "link": "https://www.hentairead.org/",
+      "icon": "https://static.everythingmoe.com/icons/hentaireadorg.png",
+      "tags": [
+        "nsfw"
+      ],
+      "is_licensed": false,
+      "is_nsfw": true,
+      "status": "active",
+      "sections": [
+        "hentairead"
+      ],
+      "details": {
+        "negatives": [
+          "Small library",
+          "New site"
+        ],
+        "info": "note: Not related with <a href=\"/s/hentairead\">hentairead</a>"
       }
     },
     "mangamaniacs": {
@@ -65671,7 +65768,32 @@
         "database"
       ],
       "details": {
-        "info": "note: no review yet"
+        "info": "note: no longer maintained since 2019"
+      }
+    },
+    "taizen": {
+      "id": "taizen",
+      "title": "Taizen",
+      "link": "https://taizen.moe/",
+      "icon": "https://static.everythingmoe.com/icons/taizen.png",
+      "tags": [
+        "Anime"
+      ],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "database"
+      ],
+      "details": {
+        "positives": [
+          "Anime Tracker + Database",
+          "Nice API"
+        ],
+        "negatives": [
+          "Only aggregate data",
+          "New site"
+        ]
       }
     },
     "ann": {
@@ -69542,6 +69664,22 @@
       ],
       "details": {
         "info": "Various tools about gacha games"
+      }
+    },
+    "akasha": {
+      "id": "akasha",
+      "title": "Akasha System",
+      "link": "https://akasha.cv/",
+      "icon": "https://static.everythingmoe.com/icons/akasha.png",
+      "tags": [],
+      "is_licensed": false,
+      "is_nsfw": false,
+      "status": "active",
+      "sections": [
+        "gacha"
+      ],
+      "details": {
+        "info": "Genshin impact character build rank/leaderboad"
       }
     },
     "mygachalist": {
